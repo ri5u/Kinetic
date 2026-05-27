@@ -2,6 +2,18 @@
 
 Kinetic is an event orchestration platform with a Laravel backend and a Next.js frontend. It covers event creation, guest invitations, RSVP handling, schedule management, guest uploads, and an event dashboard for tracking activity and engagement.
 
+![DFD1](deploy/DFD1.png)
+
+![DFD2](deploy/DFD2.png)
+
+![image1](deploy/image1.png)
+
+![image2](deploy/image2.png)
+
+![image3](deploy/image3.png)
+
+![image4](deploy/image4.png)
+
 ## What The App Does
 
 Kinetic is built around a creator portal and a guest-facing upload flow.
